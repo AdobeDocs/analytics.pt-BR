@@ -25,11 +25,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 187
+source-wordcount: '187'
 ht-degree: 87%
-
 ---
-
 # Detecção de pesquisa paga
 
 A [!UICONTROL Detecção de pesquisa paga] diferencia pesquisas pagas daquelas naturais nos [!UICONTROL Mecanismos de pesquisa] e nos relatórios de [!UICONTROL Palavras-chave de pesquisa]. É possível especificar os mecanismos de pesquisa onde você usa anúncios pagos e especificar uma sequência de caracteres encontrada no URL de uma visita a partir de um anúncio pago.
@@ -40,5 +38,5 @@ A tabela a seguir descreve os campos e opções que são usadas para [configurar
 
 | Opção | Descrição |
 | --- | --- |
-| [!UICONTROL Mecanismo de pesquisa] | Selecione um mecanismo de pesquisa na lista suspensa. Você especifica o mecanismo se usar diferentes parâmetros de string de consulta para diferentes mecanismos de pesquisa. Normalmente, o valor `Any` é suficiente. |
+| [!UICONTROL Mecanismo de pesquisa] | Select um mecanismo de pesquisa na lista suspensa. Você especifica o mecanismo se usar diferentes parâmetros de string de consulta para diferentes mecanismos de pesquisa. Normalmente, o valor `Any` é suficiente. |
 | [!UICONTROL Sequência de consulta] | Especifica uma sequência para uma correspondência que diferencia maiúsculas de minúsculas com qualquer parte do parâmetro da sequência de consulta, que é a parte do url depois do “?”. <br>**Observação**: a [!UICONTROL Detecção de pesquisa paga] diferencia maiúsculas de minúsculas. Por exemplo, uma regra que especifica “PID” como um parâmetro de sequência de consulta não irá corresponder a “pid”. Se sua organização utiliza uma mistura de maiúsculas e minúsculas, coloque os valores exatos como regras separadas, para que todos os parâmetros da sequência de consulta desejados possam ser capturados. |
