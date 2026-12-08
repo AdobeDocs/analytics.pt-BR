@@ -42,8 +42,8 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
 workflow-type: tm+mt
-source-wordcount: '2319'
-ht-degree: 64%
+source-wordcount: '2336'
+ht-degree: 63%
 ---
 # Práticas recomendadas de rotulagem
 
