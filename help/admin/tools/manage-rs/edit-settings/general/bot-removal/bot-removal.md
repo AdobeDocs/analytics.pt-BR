@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '778'
-ht-degree: 48%
+source-wordcount: '1083'
+ht-degree: 35%
 ---
 # Remoção de bot no Adobe Analytics
 
@@ -49,6 +49,22 @@ Os métodos padrão e personalizados de filtragem de bots são compatíveis em *
 | Regras de bot personalizadas | Você pode definir e adicionar regras de bot personalizadas com base em agentes de usuário, endereços IP ou intervalos IP. |
 
 Para obter mais detalhes, consulte [Entender e configurar regras de bot](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
+
+## Usar a pontuação de bot do Edge Network {#edge-bot-score}
+
+Se você enviar dados para a Adobe Analytics por meio do Adobe Experience Platform Edge Network, também poderá usar a [detecção de bot da sequência de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection). A detecção de bot da sequência de dados adiciona uma pontuação de bot de `0` até `1` a cada evento, em que `0` significa que o evento não é considerado tráfego de bot. Dependendo da configuração da sequência de dados, a pontuação pode incluir valores decimais que refletem a confiança na Edge Network de que um evento vem de um bot.
+
+Os dados do Analytics enviados pela Edge Network passam por ambos os sistemas: a detecção de bot da sequência de dados adiciona a pontuação do bot e o Analytics aplica as [regras de bot](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md) do conjunto de relatórios. As regras de bot do Analytics não usam a pontuação de bot, portanto, a pontuação não remove nenhum dado do relatório por conta própria. Como as regras de bot do Analytics já removem as ocorrências correspondentes, a pontuação do bot é mais útil para o tráfego que essas regras não capturam, como eventos sinalizados pela detecção baseada em sinal ou pelas regras de detecção de bot da sequência de dados. Para usar a pontuação de bot no seu relatório:
+
+1. Crie uma [regra de processamento](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md) que copie a variável de dados de contexto `a.x.botdetection.score` para uma eVar. A pontuação chega como esta variável de dados de contexto porque `botDetection.score` não é um dos [campos XDM que o Analytics mapeia automaticamente](/help/implement/aep-edge/xdm-var-mapping.md).
+1. Nas [configurações](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md) do eVar, defina **[!UICONTROL Expirar após]** como **[!UICONTROL Acerto]** para que cada pontuação se aplique somente ao evento do qual foi originada.
+1. [Crie um segmento](/help/components/segmentation/segmentation-workflow/seg-build.md) que exclua os valores de pontuação de bot considerados para o tráfego de bot. Aplique o segmento aos seus projetos do Analysis Workspace ou use-o em um [conjunto de relatórios virtuais](/help/components/vrs/vrs-about.md) para remover esse tráfego de todos os relatórios.
+
+>[!TIP]
+>
+>Os valores de eVar são texto, portanto, os segmentos não podem comparar as pontuações de bot numericamente. Em vez disso, use operadores de texto, como **[!UICONTROL igual]** `1` ou **[!UICONTROL começa com]** `0.9`.
+
+Para relatar também o nome do bot ou regra correspondente, mapeie `a.x.botdetection.name` para um segundo eVar.
 
 ## Usar uma combinação de ferramentas da Adobe
 
@@ -111,7 +127,7 @@ Defina pelo menos um lembrete mensal para identificar e filtrar novos bots, talv
 
 >[!MORELIKETHIS]
 >
->* [Bloqueio de bot melhor (Parte 1): Noções básicas](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-1-the-basics/ba-p/715839?profile.language=pt)
->* [Bloqueio de bot melhor (Parte 2): Identificando bots e utilizando CIDR](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-2-identifying-bots-and-leveraging-cidr/ba-p/722132?profile.language=pt)
->* [Melhor Bloqueio De Bots (Parte 3): O Controlador De Ocorrências](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-3-the-hit-governor/ba-p/727051?profile.language=pt)
+>* [Bloqueio de bot melhor (Parte 1): Noções básicas](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-1-the-basics/ba-p/715839)
+>* [Bloqueio de bot melhor (Parte 2): Identificando bots e utilizando CIDR](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-2-identifying-bots-and-leveraging-cidr/ba-p/722132)
+>* [Melhor Bloqueio De Bots (Parte 3): O Controlador De Ocorrências](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-3-the-hit-governor/ba-p/727051)
 
