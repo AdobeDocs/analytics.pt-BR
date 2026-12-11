@@ -59,7 +59,7 @@ ht-degree: 99%
       + [Anotações de cartão de pontuação](analysis-workspace/components/annotations/mobile-annotations.md)
     + Dimensões {#dimensions}
       + [Visualizar dimensões](analysis-workspace/components/dimensions/view-dimensions.md)
-      + [Analisar dimensões](analysis-workspace/components/dimensions/t-breakdown-fa.md)
+      + [Detalhar dimensões](analysis-workspace/components/dimensions/t-breakdown-fa.md)
       + [Dimensões de separação de tempo](analysis-workspace/components/dimensions/time-parting-dimensions.md)
     + [Métricas](analysis-workspace/components/apply-create-metrics.md)
     + Segmentos {#segments}

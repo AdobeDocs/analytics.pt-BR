@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: 33bb8dc51fa1e0365fbf2b4ef10fd0f044f5e368
 workflow-type: tm+mt
-source-wordcount: 1471
+source-wordcount: '1471'
 ht-degree: 44%
-
 ---
-
 # Resolução de problemas e práticas recomendadas do Report Builder
 
 {{legacy-arb}}
@@ -75,7 +73,7 @@ Os seguintes fatores podem aumentar a complexidade do pedido e resultar em um pr
   | Configuração | Desempenho mais rápido | Desempenho mais lento |
   |--- |--- |--- |
   | Detalhamentos e ordem de detalhamento | Poucos | Muitos |
-  |  | Exemplo: se você analisar A por Z, o número de itens para A deve sempre ser menor que o número de itens para Z. Se for o contrário, o tempo de solicitação pode aumentar significativamente. |  |
+  |  | Exemplo: se você detalhar A por Z, o número de itens para A deve sempre ser menor que o número de itens para Z. Se for o contrário, o tempo de solicitação pode aumentar significativamente. |  |
   | Intervalo de datas | Intervalo pequeno | Amplo alcance |
   | Filtragem | Filtragem específica | Filtragem mais popular |
   | Granularidade | Agregado | Por hora<ul><li>Diariamente</li><li>Semanalmente</li><li>Mensalmente</li><li>Trimestralmente</li><li>Anualmente</li></ul> |
@@ -115,6 +113,6 @@ Esta seção inclui uma lista de exemplos de mensagens de erro que podem ocorrer
 
 Para registrar solicitações para fins de solução de problemas, no suplemento herdado do Report Builder:
 
-1. Selecionar **[!UICONTROL Opções]**
-1. Selecione **[!UICONTROL Registrar a solicitação do Report Builder no arquivo local (para solução de problemas)]**.<br/>As solicitações são armazenadas em um arquivo com carimbo de data local em um diretório **[!UICONTROL ReportBuilderLogs]** na pasta **[!UICONTROL Documentos]**.
+1. **[!UICONTROL Opções]** do Select
+1. Select **[!UICONTROL Registra a solicitação do Report Builder no arquivo local (para solução de problemas)]**.<br/>As solicitações são armazenadas em um arquivo com carimbo de data local em um diretório **[!UICONTROL ReportBuilderLogs]** na pasta **[!UICONTROL Documentos]**.
 

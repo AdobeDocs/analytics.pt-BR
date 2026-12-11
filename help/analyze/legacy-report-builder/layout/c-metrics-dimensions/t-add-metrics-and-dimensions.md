@@ -23,11 +23,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 585
+source-wordcount: '580'
 ht-degree: 14%
-
 ---
-
 # Adicionar métricas e dimensões
 
 {{legacy-arb}}
@@ -64,11 +62,11 @@ O termo de pesquisa não é limpo:
 * Ao clicar na guia Dimension, retorne à guia Métrica.
 * Ao chamar outros subformulários (modal ou não modal) que ao sair retornarão para a Etapa 2 do assistente de solicitações. Exemplos desses formulários são
 
-   * Dimension Filter Forms
-   * Forms de formatação de intervalo de datas
-   * Formulário de Opções de Formato
-   * Prefixar-Incluir Formulário de Texto
-   * Formulário de localização do intervalo de saída
+  * Dimension Filter Forms
+  * Forms de formatação de intervalo de datas
+  * Formulário de Opções de Formato
+  * Prefixar-Incluir Formulário de Texto
+  * Formulário de localização do intervalo de saída
 
 ## Classificar uma solicitação por métrica
 

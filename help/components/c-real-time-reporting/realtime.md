@@ -55,7 +55,7 @@ O relatório em tempo real exibe o tráfego da página da Web e classifica as vi
 
 1. No lado esquerdo da página, em **[!UICONTROL Modelos]**, selecione [!UICONTROL **Modelos do Adobe**].
 
-1. Selecione [!UICONTROL **Envolvimento**] > **[!UICONTROL Tempo real]**.
+1. Select [!UICONTROL **Envolvimento**] > **[!UICONTROL Tempo Real]**.
 
 ## Entender os relatórios em tempo real
 
@@ -87,7 +87,7 @@ A configuração e a visualização de relatórios em tempo real são restritas 
 
 ## Latência dos dados como resultado da configuração A4T {#latency-a4t}
 
-Depois que a integração A4T for habilitada no Adobe [!DNL Target], haverá de 5 a 10 minutos adicionais de latência no Adobe Analytics. O aumento dessa latência permite que os dados do Analytics e do [!DNL Target] sejam armazenados no mesmo hit, permitindo dividir os testes por página e seção do site.
+Depois que a integração A4T for habilitada no Adobe [!DNL Target], haverá de 5 a 10 minutos adicionais de latência no Adobe Analytics. O aumento dessa latência permite que os dados do Analytics e do [!DNL Target] sejam armazenados no mesmo hit, permitindo detalhar os testes por página e seção do site.
 
 Esse aumento se reflete em todos os serviços e ferramentas da Adobe Analytics, incluindo os relatórios em tempo real e em transmissão ao vivo, e se aplica aos seguintes cenários:
 

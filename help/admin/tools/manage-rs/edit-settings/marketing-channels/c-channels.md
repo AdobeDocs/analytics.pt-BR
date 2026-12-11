@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 746
+source-wordcount: '746'
 ht-degree: 65%
-
 ---
-
 # Gerenciar canais de marketing
 
 >[!NOTE]
@@ -51,7 +49,7 @@ A adição de canais à página [!UICONTROL Canais de marketing] é feita indepe
 Estas são as diretrizes para a criação de canais:
 
 * Planeje com antecedência fazendo uma lista de todos os canais, para que todas as ocorrências do visitante sejam categorizadas no canal correto.
-* Inclua canais para as categorias de ocorrências [internas](/help/admin/tools/manage-rs/edit-settings/marketing-channels/mc-proc-rules.md).
+* Inclua canais para as categorias de hits [internos](/help/admin/tools/manage-rs/edit-settings/marketing-channels/mc-proc-rules.md).
 * Inclua um canal “Outras Campanhas” abrangente que será colocado depois de canais pagos e antes de canais orgânicos.
 
 

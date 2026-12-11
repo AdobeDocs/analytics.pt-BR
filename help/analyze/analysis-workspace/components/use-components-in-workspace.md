@@ -92,7 +92,7 @@ Para obter informações sobre como você pode usar a área de destino do segmen
 
    * Arraste uma ou mais dimensões do painel esquerdo para a zona de destino de segmentos para criar um segmento rápido, conforme descrito em [Adicionar segmentos a um projeto](#add-filters-to-a-project).
 
-1. Opcionalmente, é possível detalhar dimensões e itens de dimensão no Analysis Workspace com outros componentes. Para obter mais informações, consulte [Analisar dimensões no Workspace](/help/analyze/analysis-workspace/components/dimensions/t-breakdown-fa.md).
+1. Opcionalmente, é possível detalhar dimensões e itens de dimensão no Analysis Workspace com outros componentes. Para obter mais informações, consulte [Detalhar dimensões no Workspace](/help/analyze/analysis-workspace/components/dimensions/t-breakdown-fa.md).
 
 Para obter mais informações sobre como usar dimensões no Analysis Workspace, consulte [Visualizar dimensões](/help/analyze/analysis-workspace/components/dimensions/view-dimensions.md), [Detalhar dimensões](/help/analyze/analysis-workspace/components/dimensions/t-breakdown-fa.md) e [Dimensões com separação de tempo](/help/analyze/analysis-workspace/components/dimensions/time-parting-dimensions.md).
 
