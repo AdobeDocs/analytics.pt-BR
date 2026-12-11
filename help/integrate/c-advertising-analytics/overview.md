@@ -43,11 +43,9 @@ topic_v2:
     internal-label: Optimization
 source-git-commit: 7d733a6375f6c6009563bc53f5a3ff090dbc48ed
 workflow-type: tm+mt
-source-wordcount: 1132
+source-wordcount: '1132'
 ht-degree: 8%
-
 ---
-
 # Advertising Analytics
 
 O Advertising Analytics permite que você veja todos os seus dados de pesquisa paga do Google Ads e do Microsoft Advertising lado a lado no Adobe Analytics. Anteriormente, todos os dados do Google Ads ou do Microsoft Advertising precisavam ser visualizados no Adobe Advertising ou em cada interface de anúncio. Agora você pode obter dados de impressão, clique e custo diretamente de mecanismos de pesquisa, bem como Instâncias de ID AMO (Instâncias de clique).

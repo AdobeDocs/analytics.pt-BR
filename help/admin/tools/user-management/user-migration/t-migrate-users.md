@@ -22,11 +22,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: c2ae876122715b4fa6367326dc23479dd9648021
 workflow-type: tm+mt
-source-wordcount: 405
+source-wordcount: '405'
 ht-degree: 72%
-
 ---
-
 # Migrar contas de usuário do Analytics para Adobe IDs
 
 Migre usuários do sistema de gerenciamento de usuário herdado do Analytics para o Admin Console.
@@ -57,7 +55,7 @@ Migre usuários do sistema de gerenciamento de usuário herdado do Analytics par
    </tr> 
    <tr> 
       <td colname="col1"> <p>Logon herdado desativado </p> </td> 
-      <td colname="col2"> <p>O logon antigo usando uma ID de empresa está desativado. Os usuários agora acessam o CX Enterprise usando sua Adobe ID ou Enterprise ID. Quando todos os usuários tiverem atingido essa fase, você terá concluído a migração. </p> <p>Na migração, o logon antigo é desativado. Os usuários são redirecionados para <span class="filepath"> experiencecloud.adobe.com</span> e devem fazer logon usando a Adobe ID ou Enterprise ID. </p> </td> 
+      <td colname="col2"> <p>O logon antigo usando uma ID de empresa está desativado. Agora os usuários acessam o CX Enterprise usando a Adobe ID ou a Enterprise ID. Quando todos os usuários tiverem atingido essa fase, você terá concluído a migração. </p> <p>Na migração, o logon antigo é desativado. Os usuários são redirecionados para <span class="filepath"> experiencecloud.adobe.com</span> e devem fazer logon usando a Adobe ID ou Enterprise ID. </p> </td> 
    </tr> 
    </tbody> 
    </table>

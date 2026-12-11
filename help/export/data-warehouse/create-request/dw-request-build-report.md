@@ -17,11 +17,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
 workflow-type: tm+mt
-source-wordcount: 251
+source-wordcount: '251'
 ht-degree: 39%
-
 ---
-
 # Criar um relatório para uma solicitação Data Warehouse
 
 Há várias opções de configuração disponíveis ao criar uma solicitação do data warehouse. As informações a seguir descrevem como criar um relatório para a solicitação.
