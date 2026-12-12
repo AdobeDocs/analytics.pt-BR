@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 30%
+source-wordcount: '1387'
+ht-degree: 27%
 ---
 # Operadores de comparação para segmentos
 
@@ -49,6 +49,18 @@ Por exemplo, você tem um nome de página chamado *Meu produto divertido*.
 
 * O **[!UICONTROL nome de página]** **[!UICONTROL correspondências]** `* product` da regra de segmento corresponderá ao nome de página acima.
 * No entanto, a regra **[!UICONTROL Nome da página]** **[!UICONTROL corresponde]** `My \* product` corresponde somente ao nome da página *Meu* Produto*.
+
+## Espaços em valores de segmento {#spaces}
+
+{{release-limited-testing-section}}
+
+Os segmentos tratam espaços como parte do valor inserido. Isso inclui espaços no início, no meio ou no fim de um valor.
+
+* **Espaços no início ou no fim de um valor**: um espaço no início ou no fim de um valor altera o que o valor corresponde. Por exemplo, suponha que sua dimensão da ID do aplicativo inclua os valores `MyApp 1.4.2` e `MyApp 2.21.0` e você queira excluir todas as versões da versão 1:
+  * **[!UICONTROL A ID do aplicativo]** **[!UICONTROL não contém]** ` 1.` (um espaço seguido por `1.`) exclui `MyApp 1.4.2`, mas mantém `MyApp 2.21.0`.
+  * **[!UICONTROL A ID do aplicativo]** **[!UICONTROL não contém]** `1.` (sem o espaço) exclui ambos os valores, pois `2.21.0` também contém `1.`.
+* **Espaços entre palavras**: o operador **[!UICONTROL contém]** avalia todo o valor, incluindo espaços entre palavras. Por exemplo, **[!UICONTROL Nome da Página]** **[!UICONTROL contém]** `post office` corresponde a *Horário comercial*, mas não a *Postar um comentário* ou a *Locais comerciais*. Para corresponder itens que contenham qualquer uma de várias palavras, use **[!UICONTROL contém qualquer um de]**.
+* **Valores que contêm apenas espaços**: um valor composto apenas de espaços é avaliado como qualquer outro valor. Por exemplo, **[!UICONTROL Nome da Página]** **[!UICONTROL contém]** um único espaço corresponde a qualquer nome de página que contenha um espaço.
 
 ## Operadores padrão
 
