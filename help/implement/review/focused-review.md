@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 62%
+source-wordcount: '530'
+ht-degree: 53%
 ---
 # Análise focada (após cada lançamento do site)
 
@@ -43,16 +43,16 @@ Por que você deve analisar sua implementação a intervalos de poucos meses? Pa
 
 ## &#x200B;1. Comece com seus cinco KPIs principais
 
-Conhecer os cinco principais indicadores de desempenho (KPIs) ajudará a determinar as métricas e dimensões associadas que você precisa examinar. Se você não atualizou seus KPIs nos últimos seis meses ou se sua empresa ainda não criou KPIs, siga [estas instruções](/help/implement/review/define-kpis.md).
+Conhecer os cinco principais indicadores de desempenho (KPIs) ajuda a determinar as métricas e dimensões associadas que você precisa examinar. Se você não atualizou seus KPIs nos últimos seis meses ou se sua empresa ainda não criou KPIs, siga [estas instruções](/help/implement/review/define-kpis.md).
 
 ## &#x200B;2. Verifique se suas métricas e variáveis de KPI ainda estão funcionando bem
 
 Lembre-se: as atualizações de código ao longo do tempo podem ter ramificações não intencionais. Verifique se todas as métricas e dimensões associadas aos seus [5 principais KPIs](/help/implement/review/define-kpis.md) ainda estão funcionando corretamente. O momento ideal para se fazer isso é logo após o lançamento de um site; se você não tiver feito isso nos últimos meses, faça *agora*. Para fazer isso:
 
 * Crie painéis para ver as tendências de hora em hora dessas métricas e variáveis críticas (ou configure [alertas](/help/components/alerts/alerts-overview.md) para cada métrica). Em seguida, monitore-as por um ou dois dias para garantir que você está obtendo os dados esperados e que os dados estão corretos. Procure pontos de inflexão. Esteja preparado para corrigir imediatamente quaisquer problemas críticos. Se encontrar discrepâncias, verifique a camada de dados, as regras do gerenciador de tags e as regras de processamento para descobrir o motivo.
-* Execute novamente o [Painel de integridade do Analytics](https://express.adobe.com/page/tnNQGNlfzta3b/) para monitorar tendências gerais de suas métricas e variáveis de KPI.
+* Execute novamente o [Painel de integridade do Analytics](https://adobe.ly/aahealth) para monitorar tendências gerais de suas métricas e variáveis de KPI.
 
-*Para obter mais detalhes sobre como verificar se suas métricas e variáveis estão funcionando corretamente, [leia estas dicas](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608?profile.language=pt-BR) de Sarah Owen, que é especialista no Adobe Analytics.*
+*Para obter mais detalhes sobre como verificar se suas métricas e variáveis estão funcionando corretamente, [leia estas dicas](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134) de Sarah Owen, que é especialista no Adobe Analytics.*
 
 ## &#x200B;3. Examine minuciosamente os dados da seção atualizada do site
 
@@ -62,7 +62,7 @@ Verifique se a versão mais recente do site não prejudicou a coleção de dados
 
 Se você tiver adicionado ou alterado alguma métrica ou variável recentemente, será preciso atualizar seu Documento de requisitos de negócios (BRD) e a Referência de design de solução (SDR).
 
-Se você não tiver a documentação de sua implementação, exporte uma lista de variáveis e crie seu BRD ou seu SDR usando [este modelo](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=pt-BR#implementation).
+Se você não tiver a documentação de sua implementação, exporte uma lista de variáveis e crie seu BRD ou seu SDR usando [este modelo](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;5. Corrija imediatamente qualquer problema encontrado na qualidade dos dados
 
@@ -73,7 +73,7 @@ Avalie a situação e faça um plano para corrigir os dados. Em seguida, faça a
 
 >[!BEGINSHADEBOX]
 
-Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Analisar a implementação](https://video.tv.adobe.com/v/3440174?captions=por_br&quality=12&learn=on){target="_blank"} para ver um vídeo de demonstração.
+Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Analisar a implementação](https://video.tv.adobe.com/v/328340?quality=12&learn=on){target="_blank"} para ver um vídeo de demonstração.
 
 >[!ENDSHADEBOX]
 

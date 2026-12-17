@@ -34,25 +34,25 @@ topic_v2:
     internal-label: Implementation
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 73%
+source-wordcount: '399'
+ht-degree: 70%
 ---
 # Análise completa (para analisar a implementação duas vezes por ano)
 
 Por que você deve analisar sua implementação a cada seis meses? Porque é necessário garantir que sua implementação permaneça alinhada às necessidades empresariais. Além disso, convém resolver qualquer problema de qualidade dos dados enquanto ele é pequeno e antes que se transforme em um grande problema de dados que possa minar a confiança das partes interessadas. Além dessas Análises completas a cada seis meses, você também deve fazer [Análises focadas](/help/implement/review/focused-review.md) após cada lançamento de site.
 
-## &#x200B;1. Verifique se sua implementação ainda está totalmente alinhada às nossas necessidades de negócios
+## &#x200B;1. Certifique-se de que sua implementação ainda esteja totalmente alinhada às suas necessidades de negócios
 
-Conheça o proprietário da empresa e/ou os analistas para analisar as necessidades empresariais em constante mudança. Para quaisquer necessidades ou oportunidades de medição que não estejam sendo atendidas por sua implementação, descubra como atualizar seus KPIs e planos de medição. Lembre-se de registrar as alterações em seu [BRD e SDR](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=pt-BR#implementation).
+Conheça o proprietário da empresa e/ou os analistas para analisar as necessidades empresariais em constante mudança. Para quaisquer necessidades ou oportunidades de medição que não estejam sendo atendidas por sua implementação, descubra como atualizar seus KPIs e planos de medição. Lembre-se de registrar as alterações em seu [BRD e SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;2. Verifique se suas métricas e variáveis ainda estão funcionando bem
 
 Analise rapidamente todas as suas métricas e variáveis, em ordem de importância para os negócios, para verificar se os dados estão sendo coletados corretamente. Comece com suas métricas e variáveis mais importantes: aquelas associadas aos [cinco principais KPIs](/help/implement/review/define-kpis.md#review). Para fazer isso:
 
 * Crie painéis para ver visualizações mensais de tendências de suas métricas e variáveis (ou configure [alertas](/help/components/alerts/alerts-overview.md) para cada uma) para garantir que você obtenha os dados esperados e que os dados estejam corretos. Se encontrar discrepâncias, examine a camada de dados, as regras do gerenciador de tags e as regras de processamento para descobrir o motivo.
-* Execute novamente o [Painel de integridade do Analytics](https://assets.adobe.com/public/8ff304bb-18e0-434b-54d1-39199422ba1c) para monitorar tendências amplas de suas métricas e variáveis.
+* Execute novamente o [Painel de integridade do Analytics](https://adobe.ly/aahealth) para monitorar tendências amplas de suas métricas e variáveis.
 
 Não permita que sua implementação fique sobrecarregada com métricas e variáveis desnecessárias. Desative métricas ou variáveis das quais a empresa não precisa mais ou que não usa. Você pode excluí-las ou redefini-las posteriormente.
 
