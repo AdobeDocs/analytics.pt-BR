@@ -52,7 +52,7 @@ Lembre-se: as atualizações de código ao longo do tempo podem ter ramificaçõ
 * Crie painéis para ver as tendências de hora em hora dessas métricas e variáveis críticas (ou configure [alertas](/help/components/alerts/alerts-overview.md) para cada métrica). Em seguida, monitore-as por um ou dois dias para garantir que você está obtendo os dados esperados e que os dados estão corretos. Procure pontos de inflexão. Esteja preparado para corrigir imediatamente quaisquer problemas críticos. Se encontrar discrepâncias, verifique a camada de dados, as regras do gerenciador de tags e as regras de processamento para descobrir o motivo.
 * Execute novamente o [Painel de integridade do Analytics](https://adobe.ly/aahealth) para monitorar tendências gerais de suas métricas e variáveis de KPI.
 
-*Para obter mais detalhes sobre como verificar se suas métricas e variáveis estão funcionando corretamente, [leia estas dicas](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134) de Sarah Owen, que é especialista no Adobe Analytics.*
+*Para obter mais detalhes sobre como verificar se suas métricas e variáveis estão funcionando corretamente, [leia estas dicas](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=pt) de Sarah Owen, que é especialista no Adobe Analytics.*
 
 ## &#x200B;3. Examine minuciosamente os dados da seção atualizada do site
 
@@ -62,7 +62,7 @@ Verifique se a versão mais recente do site não prejudicou a coleção de dados
 
 Se você tiver adicionado ou alterado alguma métrica ou variável recentemente, será preciso atualizar seu Documento de requisitos de negócios (BRD) e a Referência de design de solução (SDR).
 
-Se você não tiver a documentação de sua implementação, exporte uma lista de variáveis e crie seu BRD ou seu SDR usando [este modelo](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
+Se você não tiver a documentação de sua implementação, exporte uma lista de variáveis e crie seu BRD ou seu SDR usando [este modelo](https://experienceleague.adobe.com/pt-br/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;5. Corrija imediatamente qualquer problema encontrado na qualidade dos dados
 

@@ -45,7 +45,7 @@ Por que você deve analisar sua implementação a cada seis meses? Porque é nec
 
 ## &#x200B;1. Certifique-se de que sua implementação ainda esteja totalmente alinhada às suas necessidades de negócios
 
-Conheça o proprietário da empresa e/ou os analistas para analisar as necessidades empresariais em constante mudança. Para quaisquer necessidades ou oportunidades de medição que não estejam sendo atendidas por sua implementação, descubra como atualizar seus KPIs e planos de medição. Lembre-se de registrar as alterações em seu [BRD e SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
+Conheça o proprietário da empresa e/ou os analistas para analisar as necessidades empresariais em constante mudança. Para quaisquer necessidades ou oportunidades de medição que não estejam sendo atendidas por sua implementação, descubra como atualizar seus KPIs e planos de medição. Lembre-se de registrar as alterações em seu [BRD e SDR](https://experienceleague.adobe.com/pt-br/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;2. Verifique se suas métricas e variáveis ainda estão funcionando bem
 
